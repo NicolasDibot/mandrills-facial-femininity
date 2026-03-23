@@ -95,4 +95,4 @@ article_dibot_mandrills/
 
 ## License
 
-Code is released under the [MIT License](LICENSE). Data files are provided for reproducibility purposes accompanying the published article.
+Code is released under the [NCSA Open Source License](LICENSE). Data files are provided for reproducibility purposes accompanying the published article.
